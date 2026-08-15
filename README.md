@@ -378,11 +378,5 @@ https://github.com/navadeep-gh
 ## ⭐ Support
 
 If you find this portfolio useful or interesting, consider giving the repository a ⭐ on GitHub.
-
----
-
-## 📄 License
-
-This project is created for personal portfolio and learning purposes.
-
-© 2026 D R Navadeep. All rights reserved.
+o/p :
+https://navadeep-gh.github.io/portfolio/
